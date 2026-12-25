@@ -1,0 +1,27 @@
+[project]
+name = "fraud-detection-app"
+version = "0.1.0"
+description = "Add your description here"
+authors = [
+    { name = "vita1304", email = "frontsvitaliy@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.168.4",
+    "joblib>=1.6.0",
+    "pandas>=3.1.2",
+    "pydantic>=2.14.4",
+    "scikit-learn>=1.10.0",
+    "uvicorn>=0.58.0",
+]
+
+[project.scripts]
+fraud-detection-app = "fraud_detection_app:main"
+
+[dependency-groups]
+dev = [
+    "httpx>=0.29.0",
+    "pytest>=9.2.0",
+]
+[tool.pytest.ini_options]
+pythonpath = ["."]
